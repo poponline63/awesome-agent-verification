@@ -50,6 +50,7 @@ An agent that reports success is not evidence of success. This list collects the
 - [Phoenix](https://github.com/Arize-ai/phoenix#readme) - Trace visualisation and evaluation workbench, strong on diagnosing retrieval and tool failures.
 - [Opik](https://github.com/comet-ml/opik#readme) - Tracing, evaluation and experiment comparison with an emphasis on debugging agent trajectories.
 - [MLflow](https://github.com/mlflow/mlflow#readme) - Experiment tracking that grew into model and evaluation tracking; the durable default for run history.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway#readme) - Command-line tool for verifying signatures and integrity of AI evidence archives locally.
 
 ## Guardrails and Output Validation
 
