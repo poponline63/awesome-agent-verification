@@ -41,6 +41,7 @@ An agent that reports success is not evidence of success. This list collects the
 - [WebArena](https://github.com/web-arena-x/webarena#readme) - Self-hosted web environments with functional correctness checks rather than text matching.
 - [OSWorld](https://github.com/xlang-ai/OSWorld#readme) - Real operating system tasks in a VM, evaluated by executing the resulting state.
 - [Terminal-Bench](https://github.com/harbor-framework/terminal-bench-1#readme) - Tasks in a terminal, graded by the state the terminal is left in.
+- [AIGov ControlArena comparison](https://github.com/AIGovDev/aigov-controlarena#readme) - Synthetic ControlArena setting comparing observe-only and authorized execution with independent SQLite state scoring.
 
 ## Tracing and Observability
 
